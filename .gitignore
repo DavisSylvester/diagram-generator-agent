@@ -47,3 +47,6 @@ bun.lockb
 # Temporary files
 tmp/
 temp/
+
+# Claude Code settings: local to each machine, never committed
+.claude/*settings*.json
